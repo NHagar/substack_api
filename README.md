@@ -2,6 +2,8 @@
 
 An unofficial Python client library for interacting with Substack newsletters and content.
 
+Support this work by [subscribing to my newsletter](https://www.readworkingcopy.com).
+
 ## Overview
 
 This library provides Python interfaces for interacting with Substack's unofficial API, allowing you to:
